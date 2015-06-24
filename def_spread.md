@@ -2,50 +2,58 @@
 
 Below you will find an excel template for defining the tables and instructions on how to fill in the spreadsheet. 
 
+|    chart_type   | year_start | year_end |      unit      | countries |                         caption                          |           notes            |
+| --------------- | ---------- | -------- | -------------- | --------- | -------------------------------------------------------- | -------------------------- |
+| line_plot_cntry |       2002 |     2014 | million people | all RAF   | Rural population in 2002 and 2014 in African countries   | Please exclude West-Sahara |
+| top_bot_dot     |       2014 |     2014 | percent        | all RAF   | Rural population share in 2014, top 20 African countries | Please exclude West-Sahara |
 
-### Download template 
+- [Excel template](templates/define_spreads.xlsx)
 
-- [templates/define_spreads.xlsx](templates/define_spreads.xlsx)
+## Detailed instruction for each column
 
-- [Instructions](collab_define_the_spread#chart_type)
+- [`indicator`](def_spread#indicator)
+- [`chart_type`](def_spread#chart_type)
+- [`year_start`](def_spread#year_start)
+- [`year_end`](def_spread#year_end)
+- [`unit`](def_spread#unit)
+- [`countries`](def_spread#countries)
+- [`caption`](def_spread#caption)
+- [`notes`](def_spread#notes)
 
-### Instruction for defining the table
 
-Click the link for each column to open a new page
-
-|            chart_type           |            year_start           |             year_end            |            unit           |           countries            |           caption            |           notes            |
-| ------------------------------- | ------------------------------- | ------------------------------- | ------------------------- | ------------------------------ | ---------------------------- | -------------------------- |
-| [Instructions](https://github.com/UNFAOstatistics/regional15/wiki/collab_define_the_spread#chart_type) | [Instructions](chart_type.html) | [Instructions](chart_type.html) | [Instructions](unit.html) | [Instructions](countries.html) | [Instructions](caption.html) | [Instructions](notes.html) |
-|                                 |                                 |                                 |                           |                                |                              |                            |
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed placerat dapibus dui nec aliquam. Sed hendrerit eu nibh nec blandit. Suspendisse vestibulum, urna sed dapibus rutrum, magna eros rhoncus augue, eu viverra metus eros aliquam lacus. Quisque accumsan ex ac sem interdum cursus. Phasellus in mauris eu justo accumsan vestibulum a at neque. Nullam eget lorem vitae risus molestie auctor. Sed convallis at elit ut cursus. Nulla tincidunt urna in dolor rhoncus pulvinar. Quisque ut leo rutrum, porttitor erat sed, scelerisque lectus. Donec iaculis turpis ut augue vulputate finibus. Nam dignissim ex ac arcu eleifend, ac imperdiet tortor cursus. Proin ac ligula ornare, ultrices nisi nec, porta ipsum. Proin sed nunc sit amet velit laoreet venenatis et ac lectus.
-
-Ut vitae facilisis neque. Ut nibh dui, semper ac iaculis quis, eleifend id tortor. In pulvinar, velit sit amet consequat condimentum, nulla erat efficitur turpis, vitae maximus nisl mi eget tellus. Proin congue quis velit in porta. Quisque facilisis augue sem, sed luctus sem tincidunt nec. Pellentesque a porta nunc, et dignissim enim. Sed dapibus urna mi, eget placerat nulla ullamcorper quis.
-
-Ut fringilla sit amet felis ut luctus. Nulla non laoreet diam, et egestas est. Sed consectetur, massa id vestibulum finibus, libero augue bibendum libero, eu fringilla libero ipsum nec enim. Integer blandit sem id nisi imperdiet pulvinar. Aliquam risus erat, fermentum vitae porttitor sit amet, tincidunt ut massa. Morbi euismod neque a consequat facilisis. Fusce pellentesque magna vitae ligula auctor ornare. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam tincidunt posuere nulla vitae rhoncus. Quisque massa risus, molestie mollis iaculis et, molestie ac eros. Fusce vulputate id libero sed eleifend. Nulla sagittis lorem ac massa semper facilisis. Integer dictum a ligula eu egestas. Suspendisse luctus dignissim purus, vitae aliquam ligula tristique in. 
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed placerat dapibus dui nec aliquam. Sed hendrerit eu nibh nec blandit. Suspendisse vestibulum, urna sed dapibus rutrum, magna eros rhoncus augue, eu viverra metus eros aliquam lacus. Quisque accumsan ex ac sem interdum cursus. Phasellus in mauris eu justo accumsan vestibulum a at neque. Nullam eget lorem vitae risus molestie auctor. Sed convallis at elit ut cursus. Nulla tincidunt urna in dolor rhoncus pulvinar. Quisque ut leo rutrum, porttitor erat sed, scelerisque lectus. Donec iaculis turpis ut augue vulputate finibus. Nam dignissim ex ac arcu eleifend, ac imperdiet tortor cursus. Proin ac ligula ornare, ultrices nisi nec, porta ipsum. Proin sed nunc sit amet velit laoreet venenatis et ac lectus.
-
-Ut vitae facilisis neque. Ut nibh dui, semper ac iaculis quis, eleifend id tortor. In pulvinar, velit sit amet consequat condimentum, nulla erat efficitur turpis, vitae maximus nisl mi eget tellus. Proin congue quis velit in porta. Quisque facilisis augue sem, sed luctus sem tincidunt nec. Pellentesque a porta nunc, et dignissim enim. Sed dapibus urna mi, eget placerat nulla ullamcorper quis.
-
-Ut fringilla sit amet felis ut luctus. Nulla non laoreet diam, et egestas est. Sed consectetur, massa id vestibulum finibus, libero augue bibendum libero, eu fringilla libero ipsum nec enim. Integer blandit sem id nisi imperdiet pulvinar. Aliquam risus erat, fermentum vitae porttitor sit amet, tincidunt ut massa. Morbi euismod neque a consequat facilisis. Fusce pellentesque magna vitae ligula auctor ornare. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam tincidunt posuere nulla vitae rhoncus. Quisque massa risus, molestie mollis iaculis et, molestie ac eros. Fusce vulputate id libero sed eleifend. Nulla sagittis lorem ac massa semper facilisis. Integer dictum a ligula eu egestas. Suspendisse luctus dignissim purus, vitae aliquam ligula tristique in. 
+# indicator
 
 # chart_type
 
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed placerat dapibus dui nec aliquam. Sed hendrerit eu nibh nec blandit. Suspendisse vestibulum, urna sed dapibus rutrum, magna eros rhoncus augue, eu viverra metus eros aliquam lacus. Quisque accumsan ex ac sem interdum cursus. Phasellus in mauris eu justo accumsan vestibulum a at neque. Nullam eget lorem vitae risus molestie auctor. Sed convallis at elit ut cursus. Nulla tincidunt urna in dolor rhoncus pulvinar. Quisque ut leo rutrum, porttitor erat sed, scelerisque lectus. Donec iaculis turpis ut augue vulputate finibus. Nam dignissim ex ac arcu eleifend, ac imperdiet tortor cursus. Proin ac ligula ornare, ultrices nisi nec, porta ipsum. Proin sed nunc sit amet velit laoreet venenatis et ac lectus.
+## Chart types
 
-Ut vitae facilisis neque. Ut nibh dui, semper ac iaculis quis, eleifend id tortor. In pulvinar, velit sit amet consequat condimentum, nulla erat efficitur turpis, vitae maximus nisl mi eget tellus. Proin congue quis velit in porta. Quisque facilisis augue sem, sed luctus sem tincidunt nec. Pellentesque a porta nunc, et dignissim enim. Sed dapibus urna mi, eget placerat nulla ullamcorper quis.
+Below you will find an excel template for defining the tables and instructions on how to fill in the spreadsheet. 
 
-Ut fringilla sit amet felis ut luctus. Nulla non laoreet diam, et egestas est. Sed consectetur, massa id vestibulum finibus, libero augue bibendum libero, eu fringilla libero ipsum nec enim. Integer blandit sem id nisi imperdiet pulvinar. Aliquam risus erat, fermentum vitae porttitor sit amet, tincidunt ut massa. Morbi euismod neque a consequat facilisis. Fusce pellentesque magna vitae ligula auctor ornare. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam tincidunt posuere nulla vitae rhoncus. Quisque massa risus, molestie mollis iaculis et, molestie ac eros. Fusce vulputate id libero sed eleifend. Nulla sagittis lorem ac massa semper facilisis. Integer dictum a ligula eu egestas. Suspendisse luctus dignissim purus, vitae aliquam ligula tristique in. 
+
+|      code     |                                           preview                                            |           notes           |
+| ------------- | -------------------------------------------------------------------------------------------- | ------------------------- |
+| `lineplot1`   | <a href="charts/lineplot.jpg"><img height=200 width=200 src="charts/lineplot.jpg"></a>       | Some notes about the plot |
+| `top_dot`     | <a href="charts/top_dot.jpg"><img height=200 width=200 src="charts/top_dot.jpg"></a>         | Some notes about the plot |
+| `bot_dot`     | <a href="charts/bot_dot.jpg"><img height=200 width=200 src="charts/bot_dot.jpg"></a>         | Some notes about the plot |
+| `top_bot_dot` | <a href="charts/top_bot_dot.jpg"><img height=200 width=200 src="charts/top_bot_dot.jpg"></a> | Some notes about the plot |
+| `map`         | <a href="charts/map.jpg"><img height=200 width=200 src="charts/map.jpg"></a>                 | Some notes about the plot |
+| `minitable`   | <a href="charts/minitable.jpg"><img height=200 width=200 src="charts/minitable.jpg"></a>     | Some notes about the plot |
+
+
 
 # year_start
 
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed placerat dapibus dui nec aliquam. Sed hendrerit eu nibh nec blandit. Suspendisse vestibulum, urna sed dapibus rutrum, magna eros rhoncus augue, eu viverra metus eros aliquam lacus. Quisque accumsan ex ac sem interdum cursus. Phasellus in mauris eu justo accumsan vestibulum a at neque. Nullam eget lorem vitae risus molestie auctor. Sed convallis at elit ut cursus. Nulla tincidunt urna in dolor rhoncus pulvinar. Quisque ut leo rutrum, porttitor erat sed, scelerisque lectus. Donec iaculis turpis ut augue vulputate finibus. Nam dignissim ex ac arcu eleifend, ac imperdiet tortor cursus. Proin ac ligula ornare, ultrices nisi nec, porta ipsum. Proin sed nunc sit amet velit laoreet venenatis et ac lectus.
 
-Ut vitae facilisis neque. Ut nibh dui, semper ac iaculis quis, eleifend id tortor. In pulvinar, velit sit amet consequat condimentum, nulla erat efficitur turpis, vitae maximus nisl mi eget tellus. Proin congue quis velit in porta. Quisque facilisis augue sem, sed luctus sem tincidunt nec. Pellentesque a porta nunc, et dignissim enim. Sed dapibus urna mi, eget placerat nulla ullamcorper quis.
+# year_end
 
-Ut fringilla sit amet felis ut luctus. Nulla non laoreet diam, et egestas est. Sed consectetur, massa id vestibulum finibus, libero augue bibendum libero, eu fringilla libero ipsum nec enim. Integer blandit sem id nisi imperdiet pulvinar. Aliquam risus erat, fermentum vitae porttitor sit amet, tincidunt ut massa. Morbi euismod neque a consequat facilisis. Fusce pellentesque magna vitae ligula auctor ornare. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam tincidunt posuere nulla vitae rhoncus. Quisque massa risus, molestie mollis iaculis et, molestie ac eros. Fusce vulputate id libero sed eleifend. Nulla sagittis lorem ac massa semper facilisis. Integer dictum a ligula eu egestas. Suspendisse luctus dignissim purus, vitae aliquam ligula tristique in. 
 
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed placerat dapibus dui nec aliquam. Sed hendrerit eu nibh nec blandit. Suspendisse vestibulum, urna sed dapibus rutrum, magna eros rhoncus augue, eu viverra metus eros aliquam lacus. Quisque accumsan ex ac sem interdum cursus. Phasellus in mauris eu justo accumsan vestibulum a at neque. Nullam eget lorem vitae risus molestie auctor. Sed convallis at elit ut cursus. Nulla tincidunt urna in dolor rhoncus pulvinar. Quisque ut leo rutrum, porttitor erat sed, scelerisque lectus. Donec iaculis turpis ut augue vulputate finibus. Nam dignissim ex ac arcu eleifend, ac imperdiet tortor cursus. Proin ac ligula ornare, ultrices nisi nec, porta ipsum. Proin sed nunc sit amet velit laoreet venenatis et ac lectus.
+# unit
 
-Ut vitae facilisis neque. Ut nibh dui, semper ac iaculis quis, eleifend id tortor. In pulvinar, velit sit amet consequat condimentum, nulla erat efficitur turpis, vitae maximus nisl mi eget tellus. Proin congue quis velit in porta. Quisque facilisis augue sem, sed luctus sem tincidunt nec. Pellentesque a porta nunc, et dignissim enim. Sed dapibus urna mi, eget placerat nulla ullamcorper quis.
 
-Ut fringilla sit amet felis ut luctus. Nulla non laoreet diam, et egestas est. Sed consectetur, massa id vestibulum finibus, libero augue bibendum libero, eu fringilla libero ipsum nec enim. Integer blandit sem id nisi imperdiet pulvinar. Aliquam risus erat, fermentum vitae porttitor sit amet, tincidunt ut massa. Morbi euismod neque a consequat facilisis. Fusce pellentesque magna vitae ligula auctor ornare. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam tincidunt posuere nulla vitae rhoncus. Quisque massa risus, molestie mollis iaculis et, molestie ac eros. Fusce vulputate id libero sed eleifend. Nulla sagittis lorem ac massa semper facilisis. Integer dictum a ligula eu egestas. Suspendisse luctus dignissim purus, vitae aliquam ligula tristique in. 
+# countries
+
+
+# caption
+
+
+# notes
