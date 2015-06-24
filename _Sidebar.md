@@ -1,0 +1,23 @@
+**1. For collaborators**
+
+- how to define the spreads
+- how to submit data
+
+
+**2. for users of yearbook process**
+
+*Data*
+
+- automated data collection
+- manual data input
+
+*Publication*
+
+- defining spreads
+   - retrieving data
+   - computations
+   - defining object types
+   - tailoring the uotput
+- covers, forewords etc.
+- metadata
+- 
