@@ -5,8 +5,6 @@ This documentation is divided in two parts
 1. for collaborators 
 2. for users of the yearbook process
 
-![](https://trakcel.com/images/process-design-1.png)
-
 ## Statistical yearbook glossary
 
 ### FAO regions
@@ -16,3 +14,6 @@ This documentation is divided in two parts
 - RAP (Asia and the Pacific)
 - REU (Europe and Central Asia)
 - RNE (Near East and North Africa)
+
+
+![](https://trakcel.com/images/process-design-1.png)
