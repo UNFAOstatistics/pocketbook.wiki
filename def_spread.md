@@ -2,12 +2,14 @@
 
 Below you will find an excel template for defining the tables and instructions on how to fill in the spreadsheet. 
 
+- [Excel template for defining the spreads](http://unfaostatistics.github.io/regional15/instructions/templates/define_spreads.xlsx)
+
 |    chart_type   | year_start | year_end |      unit      | countries |                         caption                          |           notes            |
 | --------------- | ---------- | -------- | -------------- | --------- | -------------------------------------------------------- | -------------------------- |
 | line_plot_cntry |       2002 |     2014 | million people | all RAF   | Rural population in 2002 and 2014 in African countries   | Please exclude West-Sahara |
 | top_bot_dot     |       2014 |     2014 | percent        | all RAF   | Rural population share in 2014, top 20 African countries | Please exclude West-Sahara |
 
-- [Excel template](templates/define_spreads.xlsx)
+
 
 ## Detailed instruction for each column
 
