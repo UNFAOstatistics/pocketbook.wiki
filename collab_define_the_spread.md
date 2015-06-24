@@ -7,6 +7,7 @@ Below you will find an excel template for defining the tables and instructions o
 
 - [templates/define_spreads.xlsx](templates/define_spreads.xlsx)
 
+- [Instructions](collab_define_the_spread#chart_type)
 
 ### Instruction for defining the table
 
