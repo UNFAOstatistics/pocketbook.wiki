@@ -1,10 +1,12 @@
+# Table of Content
+
 **1. For collaborators**
 
 - how to define the spreads
 - how to submit data
 
 
-**2. for users of yearbook process**
+**2. For users of yearbook process**
 
 *Data*
 
