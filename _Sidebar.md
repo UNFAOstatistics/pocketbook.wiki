@@ -3,7 +3,7 @@
 **1. For collaborators**
 
 - [how to define the spreads](def_spread)
-- how to submit data
+- [how to submit data](submit_data)
 
 
 **2. For users of yearbook process**
