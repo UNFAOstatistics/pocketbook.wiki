@@ -2,7 +2,7 @@
 
 **1. For collaborators**
 
-- how to define the spreads
+- [how to define the spreads](def_spread)
 - how to submit data
 
 
