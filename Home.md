@@ -1,4 +1,4 @@
-# Regional Statistical Yearbooks 2015
+# Regional Statistical Yearbooks Wiki
 
 This documentation is divided in two parts
 
