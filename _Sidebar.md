@@ -8,6 +8,8 @@
 
 **2. For users of yearbook process**
 
+- [Folder structure](folder)
+
 *Data*
 
 - automated data collection
