@@ -4,32 +4,38 @@ Below you will find an excel template for defining the tables and instructions o
 
 - [Excel template for defining the spreads](http://unfaostatistics.github.io/regional15/instructions/templates/define_spreads.xlsx)
 
-|    chart_type   | year_start | year_end |      unit      | countries |                         caption                          |           notes            |
-| --------------- | ---------- | -------- | -------------- | --------- | -------------------------------------------------------- | -------------------------- |
-| line_plot_cntry |       2002 |     2014 | million people | all RAF   | Rural population in 2002 and 2014 in African countries   | Please exclude West-Sahara |
-| top_bot_dot     |       2014 |     2014 | percent        | all RAF   | Rural population share in 2014, top 20 African countries | Please exclude West-Sahara |
+| PART |       TOPIC_NAME      | OBJECT_TYPE |  PLOT_OBJECTIVE  |          AREA          |                   OBJECT_DESCRIPTION                   | YEAR_START | YEAR_END |  ORIG_UNIT   |
+|------|-----------------------|-------------|------------------|------------------------|--------------------------------------------------------|------------|----------|--------------|
+|    1 | Overview              | CHART       | multi_stack_line | M49world               | World rural and urban population                       |       1961 |     2030 | people       |
+|    2 | Undernourishment      | MINITABLE   |                  | M49world + M49macroReg | Prevalence of undernourishment                         |       1992 |     2014 | percent      |
+|    3 | Dietary energy supply | CHART       | bot_dot          | Territory              | Dietary energy supply, bottom 20 (2000-02 vs. 2009-11) |       2000 |     2015 | kcal/cap/day |
+|    4 | Energy                | MAP         |                  | Territory              | Energy consumption for power irrigation, million kWh   |       2011 |     2011 | kWh          |
+
 
 
 
 ## Detailed instruction for each column
 
-- [`indicator`](def_spread#indicator)
-- [`chart_type`](def_spread#chart_type)
-- [`year_start`](def_spread#year_start)
-- [`year_end`](def_spread#year_end)
-- [`unit`](def_spread#unit)
-- [`countries`](def_spread#countries)
-- [`caption`](def_spread#caption)
-- [`notes`](def_spread#notes)
+- [`PART`](def_spread#PART)
+- [`TOPIC_NAME`](def_spread#TOPIC_NAME)
+- [`OBJECT_TYPE`](def_spread#OBJECT_TYPE)
+- [`PLOT_OBJECTIVE`](def_spread#PLOT_OBJECTIVE)
+- [`AREA`](def_spread#AREA)
+- [`OBJECT_DESCRIPTION`](def_spread#OBJECT_DESCRIPTION)
+- [`YEAR_START`](def_spread#YEAR_START)
+- [`YEAR_END`](def_spread#YEAR_END)
+- [`ORIG_UNIT`](def_spread#ORIG_UNIT)
+
+# PART
 
 
-# indicator
+# TOPIC_NAME
 
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ut pretium libero. Nam egestas eget risus dapibus egestas. Duis non urna porttitor, iaculis justo in, porttitor massa. Integer efficitur aliquam ante. Aenean ac elementum tortor, id sollicitudin enim. Cras sit amet tincidunt dolor. In ac arcu eros. Praesent dolor leo, dapibus eget velit nec, vulputate lacinia magna. Vivamus eu massa magna. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae;
 
-Etiam eu elementum lorem. Nunc eu commodo diam. Morbi dignissim, nunc at viverra convallis, ex nunc venenatis sapien, sed rhoncus risus ex vel justo. In semper viverra tortor vitae tempus. Quisque et ligula feugiat, pretium ipsum in, pharetra lorem. Vestibulum tincidunt accumsan elit, vel placerat ipsum tincidunt a. Ut hendrerit dui nibh, et sollicitudin urna pellentesque eget. Sed feugiat magna libero. Donec dui massa, hendrerit eget enim vestibulum, ornare tempus nisl. Nunc convallis nibh elit, eget feugiat tortor rutrum elementum. Aliquam at orci nisi. Curabitur ac faucibus leo. Ut viverra massa eros, quis congue nunc mollis vitae. Morbi feugiat diam odio, consequat tristique neque lobortis ut. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
+# OBJECT_TYPE
 
-# chart_type
+
+# PLOT_OBJECTIVE
 
 |      code     |                                           preview                                            |           notes           |
 | ------------- | -------------------------------------------------------------------------------------------- | ------------------------- |
@@ -41,31 +47,13 @@ Etiam eu elementum lorem. Nunc eu commodo diam. Morbi dignissim, nunc at viverra
 | `minitable`   | <a href="http://unfaostatistics.github.io/regional15//instructions/charts/minitable.jpg"><img  width=150 src="http://unfaostatistics.github.io/regional15//instructions/charts/minitable.jpg"></a>     | Some notes about the plot |
 
 
-# year_start
+# AREA
 
-# year_end
-
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ut pretium libero. Nam egestas eget risus dapibus egestas. Duis non urna porttitor, iaculis justo in, porttitor massa. Integer efficitur aliquam ante. Aenean ac elementum tortor, id sollicitudin enim. Cras sit amet tincidunt dolor. In ac arcu eros. Praesent dolor leo, dapibus eget velit nec, vulputate lacinia magna. Vivamus eu massa magna. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae;
-
-Etiam eu elementum lorem. Nunc eu commodo diam. Morbi dignissim, nunc at viverra convallis, ex nunc venenatis sapien, sed rhoncus risus ex vel justo. In semper viverra tortor vitae tempus. Quisque et ligula feugiat, pretium ipsum in, pharetra lorem. Vestibulum tincidunt accumsan elit, vel placerat ipsum tincidunt a. Ut hendrerit dui nibh, et sollicitudin urna pellentesque eget. Sed feugiat magna libero. Donec dui massa, hendrerit eget enim vestibulum, ornare tempus nisl. Nunc convallis nibh elit, eget feugiat tortor rutrum elementum. Aliquam at orci nisi. Curabitur ac faucibus leo. Ut viverra massa eros, quis congue nunc mollis vitae. Morbi feugiat diam odio, consequat tristique neque lobortis ut. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
+# OBJECT_DESCRIPTION
 
 
-# unit
+# YEAR_START
 
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ut pretium libero. Nam egestas eget risus dapibus egestas. Duis non urna porttitor, iaculis justo in, porttitor massa. Integer efficitur aliquam ante. Aenean ac elementum tortor, id sollicitudin enim. Cras sit amet tincidunt dolor. In ac arcu eros. Praesent dolor leo, dapibus eget velit nec, vulputate lacinia magna. Vivamus eu massa magna. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae;
+# YEAR_END
 
-Etiam eu elementum lorem. Nunc eu commodo diam. Morbi dignissim, nunc at viverra convallis, ex nunc venenatis sapien, sed rhoncus risus ex vel justo. In semper viverra tortor vitae tempus. Quisque et ligula feugiat, pretium ipsum in, pharetra lorem. Vestibulum tincidunt accumsan elit, vel placerat ipsum tincidunt a. Ut hendrerit dui nibh, et sollicitudin urna pellentesque eget. Sed feugiat magna libero. Donec dui massa, hendrerit eget enim vestibulum, ornare tempus nisl. Nunc convallis nibh elit, eget feugiat tortor rutrum elementum. Aliquam at orci nisi. Curabitur ac faucibus leo. Ut viverra massa eros, quis congue nunc mollis vitae. Morbi feugiat diam odio, consequat tristique neque lobortis ut. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
-
-# countries
-
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ut pretium libero. Nam egestas eget risus dapibus egestas. Duis non urna porttitor, iaculis justo in, porttitor massa. Integer efficitur aliquam ante. Aenean ac elementum tortor, id sollicitudin enim. Cras sit amet tincidunt dolor. In ac arcu eros. Praesent dolor leo, dapibus eget velit nec, vulputate lacinia magna. Vivamus eu massa magna. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae;
-
-Etiam eu elementum lorem. Nunc eu commodo diam. Morbi dignissim, nunc at viverra convallis, ex nunc venenatis sapien, sed rhoncus risus ex vel justo. In semper viverra tortor vitae tempus. Quisque et ligula feugiat, pretium ipsum in, pharetra lorem. Vestibulum tincidunt accumsan elit, vel placerat ipsum tincidunt a. Ut hendrerit dui nibh, et sollicitudin urna pellentesque eget. Sed feugiat magna libero. Donec dui massa, hendrerit eget enim vestibulum, ornare tempus nisl. Nunc convallis nibh elit, eget feugiat tortor rutrum elementum. Aliquam at orci nisi. Curabitur ac faucibus leo. Ut viverra massa eros, quis congue nunc mollis vitae. Morbi feugiat diam odio, consequat tristique neque lobortis ut. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
-# caption
-
-
-# notes
-
- Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer ut pretium libero. Nam egestas eget risus dapibus egestas. Duis non urna porttitor, iaculis justo in, porttitor massa. Integer efficitur aliquam ante. Aenean ac elementum tortor, id sollicitudin enim. Cras sit amet tincidunt dolor. In ac arcu eros. Praesent dolor leo, dapibus eget velit nec, vulputate lacinia magna. Vivamus eu massa magna. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae;
-
-Etiam eu elementum lorem. Nunc eu commodo diam. Morbi dignissim, nunc at viverra convallis, ex nunc venenatis sapien, sed rhoncus risus ex vel justo. In semper viverra tortor vitae tempus. Quisque et ligula feugiat, pretium ipsum in, pharetra lorem. Vestibulum tincidunt accumsan elit, vel placerat ipsum tincidunt a. Ut hendrerit dui nibh, et sollicitudin urna pellentesque eget. Sed feugiat magna libero. Donec dui massa, hendrerit eget enim vestibulum, ornare tempus nisl. Nunc convallis nibh elit, eget feugiat tortor rutrum elementum. Aliquam at orci nisi. Curabitur ac faucibus leo. Ut viverra massa eros, quis congue nunc mollis vitae. Morbi feugiat diam odio, consequat tristique neque lobortis ut. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
+# ORIG_UNIT
