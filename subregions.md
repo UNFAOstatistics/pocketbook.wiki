@@ -2,16 +2,38 @@
 
 Currently country groupings are defined in `./run.R` script. Each of the region:
 
-- RAP
-- REU
-- RAF
-- RNE
-- GLO
+1. RAP
+2. REU
+3. RAF
+4. RNE
+5. GLO
 
- consists of subregions, meaning that we have two level hierarchy here. In the data.frame `region_key` membership in the regions is defined for each country in following manner:
+Consists of subregions, meaning that we have two level hierarchy here. In the data.frame `region_key` membership in the regions is defined for each country in following manner:
 
-| FAOST_CODE | RAF | RAF_Northern_Africa | RAF_Western_Africa |
-| --- | --- | --- | --- |
-| 123 | TRUE | TRUE | FALSE |
-| 23 | TRUE | FALSE | TRUE |
-| 3 | TRUE | TRUE | FALSE |
+| FAOST_CODE | RAF | RAF_Northern_Africa | RNE | RNE_Europe | GLO | GLO_Africa |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| EGY | TRUE | TRUE | FALSE | FALSE | TRUE | TRUE |
+| ITA  | FALSE | FALSE | TRUE | TRUE | TRUE | FALSE |
+| USA   | FALSE | FALSE | FALSE | FALSE | TRUE | FALSE |
+| CHN   | FALSE | FALSE | FALSE | FALSE | TRUE | FALSE |
+
+The real `region_key` data.frame has 40 columns, five macro regions as in the list above and varying number of subregions. Each variable name consists of **abbreviation of the macro region** as `RAF` and the name of the subregion separated by underscore `_`, for instance `RAF_Northern_Africa`. This naming scheme allows the extraction of macroregion and subregions for particular publication.
+
+If object `region_to_report` has value `RAF`, the function `subgrouping()` will
+
+1. subset the columns that include `RAF` in the column names with `FAOST_CODE` column
+2. create a new column `group` based on the membership of each countries in the subregions
+3. return the data.frame of two columns `FAOST_CODE` and `group` as
+
+| FAOST_CODE | group | 
+| --------   | ----- |
+| EGY        | Northern Africa |
+| ZAF        | Southern Africa |
+
+Based on that data we can 
+
+1. exclude the non-African countries
+2. making comparisons, aggregations at the subregional level on the fly.
+
+This is done *automatically* or *on the fly* so if you add a new subregions or if you move country from one subregions to another, the analysis are dynamically updated
+
