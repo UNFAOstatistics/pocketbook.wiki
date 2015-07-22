@@ -8,7 +8,11 @@
 
 **2. For users of yearbook process**
 
+*Random* 
+
 - [Folder structure](folder)
+- [Subregions and regional comparisons](subregions)
+- [Conditions](conditions)
 
 *Data*
 
