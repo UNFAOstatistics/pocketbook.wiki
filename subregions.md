@@ -37,3 +37,32 @@ Based on that data we can
 
 This is done *automatically* or *on the fly* so if you add a new subregions or if you move country from one subregions to another, the analysis are dynamically updated
 
+# Creating a new region with subregions
+
+You define everything in the [`run.R`](https://github.com/UNFAOstatistics/regional15/blob/master/run.R) script starting from row ~**155**.
+
+- You need to think of a abbreviation for your macro region like `MED` for Mediterranean countries.
+- You need to list the countries based on `FAOST_CODE` that belong to subgroups:
+
+```
+MED_Northern_shore <- c(203, # Spain
+                        68,  # France
+                        106, # Italy
+                        198, # Slovenia
+                        98 # Croatia
+                         )
+MED_Southern_shore <- c(143, # Morocco
+                        124, # Libya
+                        122, # Tunisia
+                        4,   # Algeria
+                        59  # Egypt
+                         )
+```
+
+- Then you have to specify of which subgroups `MED` group is constructed of
+
+```
+MED <- c(MED_Northern_shore,
+         MED_Southhern_shore
+         )
+```
