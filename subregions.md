@@ -66,3 +66,19 @@ MED <- c(MED_Northern_shore,
          MED_Southhern_shore
          )
 ```
+
+Once this is done, you have to add this information as a part of the `region_key` data.frame by creating dummy variables for each region/subregions that stated whether country belongs or not to that group.
+
+```
+region_key$MED                <- ifelse(region_key$FAOST_CODE %in% MED, TRUE, FALSE)
+region_key$MED_Northern_shore <- ifelse(region_key$FAOST_CODE %in% MED_Northern_shore, TRUE, FALSE)
+region_key$MED_Southern_shore <- ifelse(region_key$FAOST_CODE %in% MED_Southern_shore, TRUE, FALSE)
+```
+
+After defining these steps you can now rerun the script with `region_to_report` set to `MED` and get the report you like. Though, three extra steps remain, 
+
+1. you must place
+    - `front_cover_MED.pdf` and
+    - `back_cover_MED.pdf` files in [`/input/templates/cover/`](https://github.com/UNFAOstatistics/regional15/tree/master/input/templates/cover)-folder
+2. you must specify the dimensions for map output around line 230 in [`input/syb_main.Rnw`](https://github.com/UNFAOstatistics/regional15/blob/master/input/syb_main.Rnw)-file, and
+3. you must specify the subtitle for title page around line 555 in [`input/syb_main.Rnw`](https://github.com/UNFAOstatistics/regional15/blob/master/input/syb_main.Rnw)-file
