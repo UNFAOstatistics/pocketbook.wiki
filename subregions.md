@@ -82,3 +82,36 @@ After defining these steps you can now rerun the script with `region_to_report` 
     - `back_cover_MED.pdf` files in [`/input/templates/cover/`](https://github.com/UNFAOstatistics/regional15/tree/master/input/templates/cover)-folder
 2. you must specify the dimensions for map output around line 230 in [`input/syb_main.Rnw`](https://github.com/UNFAOstatistics/regional15/blob/master/input/syb_main.Rnw)-file, and
 3. you must specify the subtitle for title page around line 555 in [`input/syb_main.Rnw`](https://github.com/UNFAOstatistics/regional15/blob/master/input/syb_main.Rnw)-file
+
+## FAOSTAT regional aggregates
+
+| AreaCode |         AreaName        |
+|----------|-------------------------|
+|     5000 | World                   |
+|     5100 | Africa                  |
+|     5101 | Eastern Africa          |
+|     5102 | Middle Africa           |
+|     5103 | Northern Africa         |
+|     5104 | Southern Africa         |
+|     5105 | Western Africa          |
+|     5200 | Americas                |
+|     5203 | Northern America        |
+|     5204 | Central America         |
+|     5206 | Caribbean               |
+|     5207 | South America           |
+|     5300 | Asia                    |
+|     5301 | Central Asia            |
+|     5302 | Eastern Asia            |
+|     5303 | Southern Asia           |
+|     5304 | South-Eastern Asia      |
+|     5305 | Western Asia            |
+|     5400 | Europe                  |
+|     5401 | Eastern Europe          |
+|     5402 | Northern Europe         |
+|     5403 | Southern Europe         |
+|     5404 | Western Europe          |
+|     5500 | Oceania                 |
+|     5501 | Australia & New Zealand |
+|     5502 | Melanesia               |
+|     5503 | Micronesia              |
+|     5504 | Polynesia               |
