@@ -180,4 +180,40 @@ After defining these steps you can now rerun the script with `region_to_report` 
 |       5802 | Landlocked developing countries |
 |       5803 | Small island developing States  |
 
+## 2015 regional aggregates
+
+|	FAOST_CODE	|	SHORT_NAME	|
+| ------ | ------------ |
+|	11000	|	Regional Office for Latin America and the Caribbean	|
+|	11001	|	Caribbean	|
+|	11002	|	Central America	|
+|	11003	|	North America	|
+|	11004	|	South America	|
+|	12000	|	Regional Office for Africa	|
+|	12001	|	Central Africa	|
+|	12002	|	Eastern Africa	|
+|	12003	|	North Africa	|
+|	12004	|	Southern Africa	|
+|	12005	|	Western Africa	|
+|	13000	|	Regional Office for Asia and the Pacific	|
+|	13001	|	East Asia	|
+|	13002	|	Pacific Islands	|
+|	13003	|	Southeast Asia	|
+|	13004	|	South and Southwest Asia	|
+|	13005	|	Central Asia	|
+|	13100	|	Developed countries	|
+|	13200	|	Developed countries	|
+|	13300	|	Developing countries	|
+|	14000	|	Regional Office for Europe and Central Asia	|
+|	14001	|	REU Caucasus and Turkey	|
+|	14002	|	REU Central Asia	|
+|	14003	|	REU Central Eastern Europe	|
+|	14004	|	REU CIS Europe	|
+|	14005	|	Israel	|
+|	14006	|	REU Other and EFTA	|
+|	14007	|	REU South Eastern Europe	|
+|	15000	|	Regional Office for the Near East	|
+|	15001	|	Gulf Cooperation Council States and Yemen	|
+|	15002	|	North Africa	|
+|	15003	|	Other Near East countries	|
 
