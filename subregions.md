@@ -201,6 +201,15 @@ After defining these steps you can now rerun the script with `region_to_report` 
 |	13003	|	Southeast Asia	|
 |	13004	|	South and Southwest Asia	|
 |	13005	|	Central Asia	|
+| 13006 | Australia New Zealand |
+| 13007 | France |
+| 13008 | Melanesia |
+| 13009 | Micronesia |
+| 13010 | Polynesia |
+| 13011 | Russian Federation |
+| 13012 | Southern Asia |
+| 13013 | United States |
+| 13014 | Western Asia |
 |	13100	|	Developed countries	|
 |	13200	|	Developed countries	|
 |	13300	|	Developing countries	|
