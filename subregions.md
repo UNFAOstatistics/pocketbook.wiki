@@ -179,6 +179,19 @@ After defining these steps you can now rerun the script with `region_to_report` 
 |       5801 | Least developed countries       |
 |       5802 | Landlocked developing countries |
 |       5803 | Small island developing States  |
+|       5816 | Low-income food-deficit economies | 
+|       5834 | East Asia | 
+|       5851 | Developed countries | 
+|       5852 | Developing countries | 
+|       5853 | Asia | 
+|       5854 | East Asia (excluding China) | 
+|       5855 | South Asia (excluding India) | 
+|       5856 | West Asia | 
+|       5857 | Caucasus and Central Asia | 
+|       5858 | Low-income economies | 
+|       5859 | Lower-middle-income economies  |
+
+
 
 ## 2015 regional aggregates
 
