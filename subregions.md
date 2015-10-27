@@ -190,6 +190,43 @@ After defining these steps you can now rerun the script with `region_to_report` 
 |       5857 | Caucasus and Central Asia | 
 |       5858 | Low-income economies | 
 |       5859 | Lower-middle-income economies  |
+| LACCaribbean | Caribbean |
+| LACCentralAmerica | Central America |
+| LACNorthAmerica | North America |
+| LACregion | Regional Office for Latin America and the Caribbean |
+| LACSouthAmerica | South America |
+| RAFCentralAfrica | Central Africa |
+| RAFEastAfrica | Eastern Africa |
+| RAFNorthAfrica | North Africa |
+| RAFregion | Regional Office for Africa |
+| RAFSouthernAfrica | Southern Africa |
+| RAFWestAfrica | Western Africa |
+| RAPCentralAsia | Central Asia |
+| RAPDeveloped | Developed countries |
+| RAPDevelopedCountries | Developed countries |
+| RAPDeveloping | Developing countries |
+| RAPEastAsia | East Asia |
+| RAPPacificIslands | Pacific Islands |
+| RAPregion | Regional Office for Asia and the Pacific |
+| RAPSoutheastAsia | Southeast Asia |
+| RAPSouthSouthwestAsia | South and Southwest Asia |
+| REUCaucAndTurkey | REU Caucasus and Turkey |
+| REUCentralAsia | REU Central Asia |
+| REUCentralEasternEurope | REU Central Eastern Europe |
+| REUCISeurope | REU CIS Europe |
+| REUIsrael | Israel |
+| REUOtherAndEFTA | REU Other and EFTA |
+| REUregion | Regional Office for Europe and Central Asia |
+| REUSouthEasternEurope | REU South Eastern Europe |
+| RNEgccsy | Gulf Cooperation Council States and Yemen |
+| RNEmaghreb | Maghreb |
+| RNEmashreq | Mashreq |
+| RNEregion | Regional Office for the Near East |
+| SOFILacReg | SOFI Regional Office for Latin America and the Caribbean |
+| SOFIRafReg | SOFI Regional Office for Africa |
+| SOFIRapReg | SOFI Regional Office for Asia and the Pacific |
+| SOFIReuReg | SOFI Regional Office for Europe and Central Asia |
+| SOFIRneReg | SOFI Regional Office for Near East and North Africa |
 
 
 
