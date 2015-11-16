@@ -1,6 +1,6 @@
 # Table of Content
 
-- Setting up the system
+-  [Setting up the system](Setting up the system)
 
 
 **1. For collaborators**
