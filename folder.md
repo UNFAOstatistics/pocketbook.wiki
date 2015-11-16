@@ -1,21 +1,23 @@
 # Folder structure
 
 ```
+.
 ├── input
 │   ├── code
-│   │   ├── aggregate
-│   │   ├── plotting
-│   │   └── tables
+│   │   └── plot
 │   ├── data
-│   │   ├── RAF
-│   │   ├── RAP
-│   │   ├── REU
-│   │   └── RNE
+│   │   └── database
 │   └── templates
-│       └── cover
+│       ├── cover
+│       ├── jpg_comparison
+│       └── latex_documentation
 └── output
+    ├── html
+    ├── jpg
     ├── pdf
     └── process
+        └── figure
+
 ```
 
 ## input
