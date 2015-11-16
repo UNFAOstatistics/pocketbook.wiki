@@ -1,5 +1,8 @@
 # Table of Content
 
+- Setting up the system
+
+
 **1. For collaborators**
 
 - [how to define the spreads](def_spread)
