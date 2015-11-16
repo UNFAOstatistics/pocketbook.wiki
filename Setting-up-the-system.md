@@ -1,5 +1,18 @@
 # Setting up the system
 
-## Windows
+## R
+
+
+## Tex
+
+
+
+## misc software
+
+- fonts PT Sans
+
+- (ghostcript)[http://ghostscript.com/download/]
+
+- [cycwin](http://cygwin.com/)
 
 ## Linux
